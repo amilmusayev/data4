@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>S-LINE Employee</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #1D0086,
+        #9750FF
+    );
+}
+
+
+
+.employee-card{
+
+    width:260px;
+    background:white;
+    border-radius:20px;
+    text-align:center;
+    padding:25px 20px;
+
+    box-shadow:
+    0 10px 30px rgba(29,0,134,0.35);
+
+    border-top:6px solid #3F66D0;
+
+}
+
+
+
+.logo{
+
+    width:120px;
+    margin-bottom:20px;
+
+}
+
+
+
+.photo{
+
+    width:130px;
+    height:130px;
+
+    object-fit:cover;
+    border-radius:50%;
+
+    border:5px solid #9750FF;
+    padding:3px;
+
+    margin-bottom:18px;
+
+}
+
+
+
+.line{
+
+    width:70px;
+    height:4px;
+
+    margin:12px auto;
+
+    border-radius:10px;
+
+    background:linear-gradient(
+        90deg,
+        #3F66D0,
+        #1D0086
+    );
+
+}
+
+
+
+.position{
+
+    font-size:16px;
+    font-weight:600;
+
+    color:#3F66D0;
+
+    margin-bottom:6px;
+
+}
+
+
+
+.name{
+
+    font-size:22px;
+    font-weight:700;
+
+    color:#1D0086;
+
+}
+
+
+
+
+@media(max-width:500px){
+
+    .employee-card{
+
+        width:220px;
+
+    }
+
+
+    .photo{
+
+        width:110px;
+        height:110px;
+
+    }
+
+
+    .name{
+
+        font-size:16px;
+
+    }
+
+
+    .position{
+
+        font-size:18px;
+
+    }
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="employee-card">
+
+
+<img class="logo" src="img/f3f9ad6d-d670-470e-b1bf-7a129e353c87.jfif">
+
+
+<img class="photo" src="img/Elşad Musatafayev.jfif">
+
+
+<div class="line"></div>
+
+
+<div class="position">
+    Texnik
+</div>
+
+
+<div class="name">
+   Elşad Musatafayev
+</div>
+
+
+</div>
+
+
+</body>
+</html>
